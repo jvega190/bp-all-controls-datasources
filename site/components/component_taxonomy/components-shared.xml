@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+	<content-type>/component/taxonomy</content-type>
+	<display-template/>
+	<no-template-required>true</no-template-required>
+	<merge-strategy>inherit-levels</merge-strategy>
+	<objectGroupId>f35f</objectGroupId>
+	<objectId>f35fed86-6f85-0389-e504-72e522779666</objectId>
+	<internal-name>Components Shared</internal-name>
+	<file-name>components-shared.xml</file-name>
+	<folder-name/>
+	<createdDate>2025-09-30T23:27:04.785Z</createdDate>
+	<createdDate_dt>2025-09-30T23:27:04.785Z</createdDate_dt>
+	<lastModifiedDate>2025-09-30T23:27:04.785Z</lastModifiedDate>
+	<lastModifiedDate_dt>2025-09-30T23:27:04.785Z</lastModifiedDate_dt>
+</component>

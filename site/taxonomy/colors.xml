@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+    <content-type>/component/taxonomy</content-type>
+    <display-template/>
+    <no-template-required>true</no-template-required>
+    <merge-strategy>inherit-levels</merge-strategy>
+    <objectGroupId>431d</objectGroupId>
+    <objectId>431ddf5f-9ad1-7c60-c130-62ecf0dc5715</objectId>
+    <internal-name>Colors</internal-name>
+    <file-name>colors.xml</file-name>
+    <folder-name/>
+    <items item-list="true">
+        <item>
+            <key>red</key>
+            <value>Red</value>
+        </item>
+        <item>
+            <key>blue</key>
+            <value>Blue</value>
+        </item>
+        <item>
+            <key>green</key>
+            <value>Green</value>
+        </item>
+    </items>
+    <createdDate>2025-09-30T23:16:52.315Z</createdDate>
+    <createdDate_dt>2025-09-30T23:16:52.315Z</createdDate_dt>
+    <lastModifiedDate>2025-09-30T23:16:52.315Z</lastModifiedDate>
+    <lastModifiedDate_dt>2025-09-30T23:16:52.315Z</lastModifiedDate_dt>
+</component>

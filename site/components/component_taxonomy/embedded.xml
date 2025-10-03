@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+	<content-type>/component/taxonomy</content-type>
+	<display-template/>
+	<no-template-required>true</no-template-required>
+	<merge-strategy>inherit-levels</merge-strategy>
+	<objectGroupId>9756</objectGroupId>
+	<objectId>97568088-1257-0c34-8f65-98fe96eaa9f6</objectId>
+	<file-name>embedded.xml</file-name>
+	<folder-name/>
+	<internal-name>embedded</internal-name>
+	<createdDate>2025-09-30T23:26:36.620Z</createdDate>
+	<createdDate_dt>2025-09-30T23:26:36.620Z</createdDate_dt>
+	<lastModifiedDate>2025-09-30T23:26:36.620Z</lastModifiedDate>
+	<lastModifiedDate_dt>2025-09-30T23:26:36.620Z</lastModifiedDate_dt>
+</component>

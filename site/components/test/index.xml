@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<page>
+	<content-type>/page/dummypage</content-type>
+	<display-template/>
+	<no-template-required>true</no-template-required>
+	<merge-strategy>inherit-levels</merge-strategy>
+	<objectGroupId>1b04</objectGroupId>
+	<objectId>1b04ce17-4191-c628-0d76-5c52631a9db2</objectId>
+	<file-name>index.xml</file-name>
+	<folder-name>test</folder-name>
+	<internal-name>test</internal-name>
+	<navLabel>test</navLabel>
+	<placeInNav>false</placeInNav>
+	<orderDefault_f>-1</orderDefault_f>
+	<createdDate>2025-09-30T23:26:14.958Z</createdDate>
+	<createdDate_dt>2025-09-30T23:26:14.958Z</createdDate_dt>
+	<lastModifiedDate>2025-09-30T23:26:14.958Z</lastModifiedDate>
+	<lastModifiedDate_dt>2025-09-30T23:26:14.958Z</lastModifiedDate_dt>
+</page>
